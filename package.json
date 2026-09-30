@@ -1,0 +1,1 @@
+{"name":"period-ai","private":true,"version":"1.0.0","description":"Period \u2014 longitudinal AI companion. Static single-file build served via Vercel.","scripts":{"build":"vite build"},"devDependencies":{"vite":"^8.2.0"}}
