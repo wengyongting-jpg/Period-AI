@@ -1,5 +1,9 @@
 # Period — longitudinal AI companion (prototype)
 
+[![Period prototype showing an insight with its source timeline](docs/period-ai-demo.png)](https://period-ai.vercel.app)
+
+**[Open the Vercel demo](https://period-ai.vercel.app)** · Mock data only; nothing is uploaded or saved.
+
 A small front-end prototype exploring one question: what should an AI health
 companion remember, and what should it refuse to decide?
 
