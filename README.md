@@ -61,6 +61,11 @@ privacy/compliance assessment before any use with real health data.
 - No LLM mode, no backend, no authentication.
 - English and Chinese keywords only.
 
+## Product notes
+
+- `docs/product-north-star.md` — north-star hypotheses, measured proxies, guardrails, validation plan.
+- `docs/retrospective.md` — six-part decision retrospective.
+
 ## License
 
 MIT — see [LICENSE](LICENSE).
